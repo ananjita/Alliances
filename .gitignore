@@ -1,0 +1,6 @@
+**/target/
+**/.idea/
+.env
+*.log
+work-m2/
+backend/maven-settings-local.xml
